@@ -86,3 +86,7 @@ missing list. `drawForm` lays out the PDF. Add new files to `ASSETS` in `sw.js`.
 - Until a phone syncs, its work exists only on that phone. iPhone Safari can clear data for a site not used for 7 days unless it is added to the Home Screen.
 - `vendor/` holds jsPDF 2.5.2, JSZip 3.10.1 and Firebase 10.14.1 so that the app opens offline.
 - The AI reader needs signal.
+
+## Temporary Christmas theme
+
+From 21 Dec 2026 00:00 to 28 Dec 2026 23:59 Malaysia time (UTC+8) the header turns festive red, primary buttons turn green, a dismissible banner appears, and a few snowflakes fall. Outside that window the app looks as usual; the code can stay. For a preview, add `?xmas=1` to force the theme on or `?xmas=0` to force it off. The date check uses UTC+8, not the phone's time zone.

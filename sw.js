@@ -1,10 +1,11 @@
 /* Offline support: serve from cache immediately, refresh the cache in the
    background, so a phone with no signal still opens the app and the next
    load with signal picks up any new version. */
-const CACHE = 'energy-check-v9';
+const CACHE = 'energy-check-v10';
 const ASSETS = [
   './',
   './index.html',
+  './xmas.js',
   './manifest.json',
   './vendor/jspdf.umd.min.js',
   './vendor/jszip.min.js',
